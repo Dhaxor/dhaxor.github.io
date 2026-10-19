@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["6RMFGXBQ82.com.dhaxor.ludoroyale"],
+        "components": [
+          { "/": "/ludo-royale/join*", "comment": "Ludo Royale room invites" }
+        ]
+      }
+    ]
+  }
+}
